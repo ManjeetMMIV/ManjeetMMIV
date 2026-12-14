@@ -6,7 +6,7 @@
 <!-- Typing Animation -->
 <div align="center">
   <a href="https://manjeetmmiv.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+Manjeet!+%F0%9F%91%8B;Full-Stack+Developer+%26+DSA+Enthusiast;Building+cool+things+on+the+web;Check+out+my+portfolio+%E2%86%92+manjeetmmiv.vercel.app" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+Manjeet!+%F0%9F%91%8B;Data-Scientist+Developer+%26+DSA+Enthusiast;Building+cool+things+on+the+web;Check+out+my+portfolio+%E2%86%92+manjeetmmiv.vercel.app" alt="Typing SVG" />
   </a>
 </div>
 
@@ -45,10 +45,10 @@ const manjeet = {
     leetcode: "manjeetmmiv",
     github: "manjeetmmiv",
   },
-  focus: ["Full-Stack Development", "DSA & Competitive Programming", "AI / ML"],
-  currentlyBuilding: "Next-gen web apps & intelligent tools",
-  funFact: "MMIV = 2004 in Roman numerals",
-  askMeAbout: ["Web Dev", "System Design", "Hackathons", "Open Source"],
+  focus: ["Agentic AI", "ML", "DL", "Full-Stack Development", "DSA & Competitive Programming"],
+  currentlyBuilding: "AI agents, backend systems",
+  funFact: "MMIV = 2004 in Roman numerals :)",
+  askMeAbout: ["AI", "DL", "Web Dev", "System Design", "Hackathons", "Open Source"],
 };
 ```
 
